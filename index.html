@@ -9,6 +9,13 @@
 <!-- レイヤーリストUIのスタイルシート読み込み -->
 <link href="./img/layerListStyle.css" rel="stylesheet" type="text/css">
 
+<!-- Figma redesign -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="./css/redesign.css" rel="stylesheet" type="text/css">
+<link href="./css/pro-density.css" rel="stylesheet" type="text/css">
+
 <!-- SVGMapのコアAPIの読み込み -->
 <script type="text/javascript" src="https://unpkg.com/jsts@1.6.1/dist/jsts.min.js"></script>
 <script type="module">
@@ -31,9 +38,6 @@ if ( svgMap.setDefaultHilightStyle ){
 <body bgcolor="#ffffff" style="overflow:hidden;" >
  <div id="mapcanvas" data-src="ContainerDemo0.svg" data-custom-layers-root="./customLayerSettings/"></div>
  <div id="gui">
-  <img id="zoomupButton" style="left: 5px; top: 5px; position: absolute;" src="./img/zoomup.png" onclick="svgMap.zoomup()" width="20" height="20" />
-  <img id="zoomdownButton" style="left: 5px; top: 25px; position: absolute;" src="./img/zoomdown.png" onclick="svgMap.zoomdown()" width="20" height="20" />
-  <img id="gpsButton" style="left: 5px; top: 45px; position: absolute;" src="./img/gps.png" onclick="svgMap.gps()" width="20" height="20" />
   
   <span style="right: 23px; top: 2px; position: absolute;font-size:14px;color:blue"><a href="https://hyperlayering.org/" target="_blabk">HLMap</a> home page</span>
   <img id="copyPermaLink" style="right: 3px; top: 3px; position: absolute;width:15px;height:15px;cursor:pointer;" onclick="svgMap.getBasicPermanentLink(true)" src="./img/permaLink.png" title="パーマリンクをクリックボードにコピーする">
@@ -59,5 +63,7 @@ if ( svgMap.setDefaultHilightStyle ){
   
   
  </div>
+<script src="js/poiCard.js"></script>
+<script src="js/layerUI.js"></script>
 </body>
 </html>
